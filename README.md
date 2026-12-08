@@ -1,6 +1,6 @@
 # Front-End AI Bug & Edge-Case Sandbox
 
-**Live Demo:** https
+**Live Demo:** https://jocular-kringle-11141b.netlify.app
 **Tech Stack:** HTML5, CSS3, Vanilla JavaScript (ES6+)
 
 
