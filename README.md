@@ -1,3 +1,9 @@
+# Front-End AI Bug & Edge-Case Sandbox
+
+**Live Demo:** https
+**Tech Stack:** HTML5, CSS3, Vanilla JavaScript (ES6+)
+
+
 An interactive code-review and RLHF evaluation sandbox demonstrating common bugs in LLM-generated front-end code alongside hardened reference implementations and structured root-cause justifications.
 
 ## Included Case Studies
