@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Front-End AI Bug &amp; Edge-Case Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="sandbox">
+    <header class="header">
+      <div>
+        <p class="eyebrow">RLHF &amp; Code Review Portfolio</p>
+        <h1>Front-End AI Bug &amp; Edge-Case Sandbox</h1>
+      </div>
+      <p class="lead">
+        Compare flawed AI-generated snippets against safe implementations, trigger real edge cases in the sandbox, and inspect structured root-cause notes.
+      </p>
+    </header>
+
+    <nav class="case-tabs" aria-label="Bug case studies" id="caseTabs"></nav>
+
+    <section class="case-overview panel" aria-live="polite">
+      <div class="overview-top">
+        <div>
+          <span id="caseCategory" class="badge"></span>
+          <h2 id="caseTitle"></h2>
+        </div>
+        <span id="caseSeverity" class="severity"></span>
+      </div>
+      <p id="casePrompt" class="prompt-box"></p>
+      <p id="caseSummary" class="muted"></p>
+    </section>
+
+    <section class="code-grid" aria-label="Code comparison">
+      <article class="panel code-card">
+        <div class="card-head">
+          <h3>Broken AI Snippet</h3>
+          <span class="tag bad">Flawed</span>
+        </div>
+        <pre><code id="brokenCode"></code></pre>
+      </article>
+
+      <article class="panel code-card">
+        <div class="card-head">
+          <h3>Fixed Reference Snippet</h3>
+          <span class="tag good">Hardened</span>
+        </div>
+        <pre><code id="fixedCode"></code></pre>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="labHeading">
+      <div class="overview-top">
+        <div>
+          <h2 id="labHeading">Interactive Bug Lab</h2>
+          <p id="labHint" class="muted"></p>
+        </div>
+        <div class="mode-switch" role="group" aria-label="Sandbox mode">
+          <button type="button" id="modeBrokenBtn" class="mode-btn active">Run Broken Mode</button>
+          <button type="button" id="modeFixedBtn" class="mode-btn">Run Fixed Mode</button>
+        </div>
+      </div>
+
+      <div id="interactiveStage" class="stage"></div>
+      <div id="diagnosticLog" class="diagnostic-log" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="rubricHeading">
+      <h2 id="rubricHeading">Code Review Justification</h2>
+      <ul id="rubricList" class="rubric-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
